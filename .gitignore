@@ -1,0 +1,5 @@
+data/
+*.csv
+*.pkl
+*.pyc
+__pycache__/
